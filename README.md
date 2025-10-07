@@ -1,16 +1,24 @@
-## Hi there 👋
+# 💫 Sobre mim:
 
-<!--
-**Tucho64/tucho64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Me chamo Paulo :)
+- Atualmente estou cursando 2º semestre de SI
+- Comecei a me interessar por essa área em 2023 e desde lá venho estudando e praticando
+- Em busca da minha primeira oportunidade na área
 
-Here are some ideas to get you started:
+# 💻 Tech Stack:
+<div style="display: flex; align-items: center; gap: .6rem">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="50"/>
+
+</div>
+
+# 📊 Stats:
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Tucho64&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=donut&custom_title=Linguagens)
+
+---
